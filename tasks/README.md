@@ -43,6 +43,8 @@ Xây dựng một nền tảng nghe nhạc trực tuyến hiện đại, kết n
 | **US25** | **Quản lý thư viện cá nhân** | P1 | 📝 To Do | - Xem danh sách bài hát đã tạo.<br>- Sửa/Xóa bài hát (Xác nhận trước khi xóa). |
 | **US37** | **Quản lý Ca sĩ (Admin)** | P1 | 📝 To Do | - Thêm mới Ca sĩ: Tên, Ảnh đại diện.<br>- Xem DS ca sĩ theo AlphaB. |
 | **US40** | **Khám phá theo Ca sĩ** | P1 | 📝 To Do | - Xem toàn bộ bài hát của 1 ca sĩ cụ thể.<br>- Tính năng "Phát tất cả" nhạc của ca sĩ đó. |
+| **US57** | **Hiển thị lời bài hát (Lyrics)** | P1 | 📝 To Do | - Đồng bộ lời nhạc theo thời gian thực (LRC format).<br>- Cho phép đóng/mở khung lời nhạc khi đang phát. |
+| **US59** | **Hệ thống Album** | P2 | 📝 To Do | - Admin/Artist tạo Album (nhóm bài hát).<br>- Hiển thị Year of Release và Type (Single/EP/Album). |
 
 ### 💿 Epic 3: Danh sách phát (Playlist Management)
 *Quản lý và tổ chức các bộ sưu tập nhạc.*
@@ -50,6 +52,7 @@ Xây dựng một nền tảng nghe nhạc trực tuyến hiện đại, kết n
 | ID | User Story | Priority | Trạng thái | Acceptance Criteria (AC) |
 | :--- | :--- | :---: | :---: | :--- |
 | **US29** | **Tạo Playlist mới** | P1 | 📝 To Do | - Tên Playlist, Ảnh bìa.<br>- Cho phép tìm và thêm nhanh bài hát khi tạo. |
+| **US58** | **Quản lý Hàng chờ (Queue)** | P1 | 📝 To Do | - Hiển thị danh sách "Phát tiếp theo".<br>- Cho phép kéo thả để đổi thứ tự hoặc xóa khỏi hàng chờ. |
 | **US30** | **Xem chi tiết Playlist** | P1 | 📝 To Do | - Hiển thị danh sách bài hát bên trong.<br>- Hiển thị tổng lượt nghe/like của playlist. |
 | **US31** | **Chỉnh sửa Playlist** | P1 | 📝 To Do | - Thêm/Xóa bài hát trong playlist.<br>- Thay đổi thứ tự bài hát (nếu có). |
 | **US32** | **Playlist Library** | P1 | 📝 To Do | - Danh sách các playlist cá nhân đã tạo (phân trang). |
@@ -62,6 +65,7 @@ Xây dựng một nền tảng nghe nhạc trực tuyến hiện đại, kết n
 | :--- | :--- | :---: | :---: | :--- |
 | **US43** | **Bình luận (Feedback)** | P2 | 📝 To Do | - Gửi bình luận dưới Bài hát/Playlist.<br>- Xem DS bình luận (Mới nhất lên đầu). |
 | **US47** | **Quản lý bình luận** | P2 | 📝 To Do | - User có quyền xóa bình luận của mình hoặc trên nội dung do mình tạo. |
+| **US60** | **Báo cáo vi phạm (Report)** | P2 | 📝 To Do | - User có thể report bài hát/bình luận.<br>- Admin có dashboard để duyệt và xử lý các report này. |
 | **US49** | **Hệ thống Like (Yêu thích)** | P1 | 📝 To Do | - Like/Unlike bài hát và playlist.<br>- Cập nhật số lượt like real-time. |
 | **US53** | **Trung tâm thông báo** | P2 | 📝 To Do | - Thông báo tại Quả chuông khi có Like/Comment mới trên nội dung của user. |
 
